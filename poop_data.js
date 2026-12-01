@@ -1,5 +1,5 @@
 const POOP_META = {
-  "generated_at": "2026-12-01T03:59:02Z"
+  "generated_at": "2026-12-01T16:05:32Z"
 };
 const POOP_ENTRIES = [
   {
@@ -1999,6 +1999,15 @@ const POOP_ENTRIES = [
     "notes": "7:30 - Levi took himself to the bathroom and did a large, soft poop. (potty-training channel in Slack, posted by Jake Heller at 7:30pm Nov 30; am/pm not stated, read as 7:30pm from the post time)",
     "logged": "2026-12-01T03:30:06Z",
     "by": "Jake"
+  },
+  {
+    "date": "2026-12-01",
+    "time": "01:00",
+    "size": "small",
+    "texture": "",
+    "notes": "Levi woke up in the middle of the night with a smallish poop, around 1am (potty-training channel in Slack, posted by Miki Heller at 7:16am Dec 1; time approximate 'around 1am'; texture not stated; size read from 'smallish')",
+    "logged": "2026-12-01T15:16:54Z",
+    "by": "Miki"
   }
 ];
 const DOSE_MARKERS = [
