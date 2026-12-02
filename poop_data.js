@@ -1,5 +1,5 @@
 const POOP_META = {
-  "generated_at": "2026-12-02T05:10:54Z"
+  "generated_at": "2026-12-02T23:19:50Z"
 };
 const POOP_ENTRIES = [
   {
@@ -2017,6 +2017,15 @@ const POOP_ENTRIES = [
     "notes": "8:30pm \u2014 Levi had a very liquidy poop on the toilet. Hard to tell volume but it seemed small/medium (potty-training channel in Slack, posted by Jake Heller at 8:34pm Dec 1)",
     "logged": "2026-12-02T04:34:16Z",
     "by": "Jake"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "07:40",
+    "size": "big",
+    "texture": "liquid",
+    "notes": "7:40 am Levi poop in his pull-up.  Liquid poop big amount. (potty-training channel in Slack, posted by Ana at 1:35pm Dec 2)",
+    "logged": "2026-12-02T21:35:11Z",
+    "by": "Ana"
   }
 ];
 const DOSE_MARKERS = [
