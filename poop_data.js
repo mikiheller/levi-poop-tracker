@@ -1,5 +1,5 @@
 const POOP_META = {
-  "generated_at": "2026-12-02T23:19:50Z"
+  "generated_at": "2026-12-05T15:57:55Z"
 };
 const POOP_ENTRIES = [
   {
@@ -2026,6 +2026,24 @@ const POOP_ENTRIES = [
     "notes": "7:40 am Levi poop in his pull-up.  Liquid poop big amount. (potty-training channel in Slack, posted by Ana at 1:35pm Dec 2)",
     "logged": "2026-12-02T21:35:11Z",
     "by": "Ana"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "",
+    "size": "large",
+    "texture": "mashed potato",
+    "notes": "Both today and yesterday, which I forgot to report, Levi woke up with a large mashed-potato amount of poop inside his diaper. Both times, it seems like he had just done it. It didn't seem like he was in it for that long. (potty-training channel in Slack, posted by Jake Heller at 7:48am Dec 5; late report for Dec 4; time not stated, left blank; woke up with it in diaper)",
+    "logged": "2026-12-05T15:48:01Z",
+    "by": "Jake"
+  },
+  {
+    "date": "2026-12-05",
+    "time": "",
+    "size": "large",
+    "texture": "mashed potato",
+    "notes": "Both today and yesterday, which I forgot to report, Levi woke up with a large mashed-potato amount of poop inside his diaper. Both times, it seems like he had just done it. It didn't seem like he was in it for that long. (potty-training channel in Slack, posted by Jake Heller at 7:48am Dec 5; this row is today's; time not stated, left blank; woke up with it in diaper)",
+    "logged": "2026-12-05T15:48:01Z",
+    "by": "Jake"
   }
 ];
 const DOSE_MARKERS = [
