@@ -1,5 +1,5 @@
 const POOP_META = {
-  "generated_at": "2026-12-05T15:57:55Z"
+  "generated_at": "2026-12-07T16:11:37Z"
 };
 const POOP_ENTRIES = [
   {
@@ -2043,6 +2043,15 @@ const POOP_ENTRIES = [
     "texture": "mashed potato",
     "notes": "Both today and yesterday, which I forgot to report, Levi woke up with a large mashed-potato amount of poop inside his diaper. Both times, it seems like he had just done it. It didn't seem like he was in it for that long. (potty-training channel in Slack, posted by Jake Heller at 7:48am Dec 5; this row is today's; time not stated, left blank; woke up with it in diaper)",
     "logged": "2026-12-05T15:48:01Z",
+    "by": "Jake"
+  },
+  {
+    "date": "2026-12-07",
+    "time": "03:30",
+    "size": "small/medium",
+    "texture": "mashed potato",
+    "notes": "3:30am \u2014 Levi woke up with a small/medium poop in his diaper, mashed potatoes (potty-training channel in Slack, posted by Jake Heller at 7:23am Dec 7)",
+    "logged": "2026-12-07T15:23:17Z",
     "by": "Jake"
   }
 ];
