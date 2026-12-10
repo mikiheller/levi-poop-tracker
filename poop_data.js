@@ -1,5 +1,5 @@
 const POOP_META = {
-  "generated_at": "2026-12-09T04:34:45Z"
+  "generated_at": "2026-12-10T03:45:26Z"
 };
 const POOP_ENTRIES = [
   {
@@ -2061,6 +2061,15 @@ const POOP_ENTRIES = [
     "texture": "very loose",
     "notes": "8:20 medium poop very loose (potty-training channel in Slack, posted by Giuliane Messias at 8:27pm Dec 8; am/pm not stated, read as 8:20pm because it was posted 8:27pm)",
     "logged": "2026-12-09T04:27:49Z",
+    "by": "Giuliane"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "18:45",
+    "size": "big",
+    "texture": "mashed potato",
+    "notes": "6:45 big poop mashed potatoes (potty-training channel in Slack, posted by Giuliane Messias at 7:16pm Dec 9; am/pm not stated, read as 6:45pm because it was posted 7:16pm)",
+    "logged": "2026-12-10T03:16:17Z",
     "by": "Giuliane"
   }
 ];
