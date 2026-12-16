@@ -1,5 +1,5 @@
 const POOP_META = {
-  "generated_at": "2026-12-11T04:58:17Z"
+  "generated_at": "2026-12-16T03:15:50Z"
 };
 const POOP_ENTRIES = [
   {
@@ -2080,6 +2080,42 @@ const POOP_ENTRIES = [
     "notes": "8pm medium poop a bit more consistent than mashed potatoes (potty-training channel in Slack, posted by Giuliane Messias at 8:16pm Dec 10)",
     "logged": "2026-12-11T04:16:18Z",
     "by": "Giuliane"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "",
+    "size": "large",
+    "texture": "mesh potato",
+    "notes": "Levi woke up with a large mesh potato poop in his diaper this morning. (potty-training channel in Slack, posted by Miki Heller at 8:45am Dec 13; time not stated, left blank; woke up with it in diaper)",
+    "logged": "2026-12-13T16:45:30Z",
+    "by": "Miki"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "19:55",
+    "size": "big",
+    "texture": "melting",
+    "notes": "7:55 PM  Big amount of melting poop. (potty-training channel in Slack, posted by Ana at 7:59pm Dec 14)",
+    "logged": "2026-12-15T03:59:26Z",
+    "by": "Ana"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "",
+    "size": "big",
+    "texture": "mashed potatoes",
+    "notes": "Forget to post here but today morning his diaper was with a big poop mashed potatoes (potty-training channel in Slack, posted by Giuliane Messias at 8:16pm Dec 14; same-day late report for the morning; time not stated, left blank)",
+    "logged": "2026-12-15T04:16:04Z",
+    "by": "Giuliane"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "18:27",
+    "size": "medium",
+    "texture": "mashed potatoes",
+    "notes": "6:27 Medium mashed potatoes poop. (potty-training channel in Slack, posted by Ana at 6:34pm Dec 15; am/pm not stated, read as 6:27pm because it was posted 6:34pm)",
+    "logged": "2026-12-16T02:34:55Z",
+    "by": "Ana"
   }
 ];
 const DOSE_MARKERS = [
