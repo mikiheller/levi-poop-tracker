@@ -1,5 +1,5 @@
 const POOP_META = {
-  "generated_at": "2026-12-27T00:15:27Z"
+  "generated_at": "2026-12-28T03:27:26Z"
 };
 const POOP_ENTRIES = [
   {
@@ -2170,6 +2170,15 @@ const POOP_ENTRIES = [
     "notes": "3:45pm pooped medium soft (potty-training channel in Slack)",
     "logged": "2026-12-26T23:50:17Z",
     "by": "Miki"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "18:20",
+    "size": "medium",
+    "texture": "mashed potatoes",
+    "notes": "6:20pm medium mashed potatoes (potty-training channel in Slack)",
+    "logged": "2026-12-28T02:29:01Z",
+    "by": "Giuliane"
   }
 ];
 const DOSE_MARKERS = [
