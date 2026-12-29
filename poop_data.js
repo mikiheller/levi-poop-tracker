@@ -1,5 +1,5 @@
 const POOP_META = {
-  "generated_at": "2026-12-29T04:38:29Z"
+  "generated_at": "2026-12-29T18:44:51Z"
 };
 const POOP_ENTRIES = [
   {
@@ -2185,7 +2185,7 @@ const POOP_ENTRIES = [
     "time": "20:00",
     "size": "medium",
     "texture": "",
-    "notes": "8pm medium poop (potty-training channel in Slack)",
+    "notes": "8pm medium poop (potty-training channel in Slack) | Possibly the same event, not counted twice: Ana posted at 10:42am Dec 29: \"Forgot to login last night he pooped in his pull-ups before bed. Big smash potato big amount.\"",
     "logged": "2026-12-29T04:06:32Z",
     "by": "Miki"
   }
