@@ -1,5 +1,5 @@
 const POOP_META = {
-  "generated_at": "2026-12-30T01:47:50Z"
+  "generated_at": "2026-12-30T04:49:09Z"
 };
 const POOP_ENTRIES = [
   {
@@ -2196,6 +2196,15 @@ const POOP_ENTRIES = [
     "texture": "melting",
     "notes": "5:30 walked to the bathroom by himself. Big amount pooped, melting poop. (potty-training channel in Slack, posted by Ana at 5:36pm Dec 29; am/pm not stated, read as 5:30pm because it was posted 5:36pm)",
     "logged": "2026-12-30T01:36:15Z",
+    "by": "Ana"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "19:55",
+    "size": "small",
+    "texture": "very dry",
+    "notes": "7:55 pm he pooped a little bit in his pull-ups very dry poop (potty-training channel in Slack, posted by Ana at 7:57pm Dec 29; size recorded as small from \"a little bit\")",
+    "logged": "2026-12-30T03:57:19Z",
     "by": "Ana"
   }
 ];
