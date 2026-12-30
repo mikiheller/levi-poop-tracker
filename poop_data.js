@@ -1,5 +1,5 @@
 const POOP_META = {
-  "generated_at": "2026-12-29T18:44:51Z"
+  "generated_at": "2026-12-30T01:47:50Z"
 };
 const POOP_ENTRIES = [
   {
@@ -2188,6 +2188,15 @@ const POOP_ENTRIES = [
     "notes": "8pm medium poop (potty-training channel in Slack) | Possibly the same event, not counted twice: Ana posted at 10:42am Dec 29: \"Forgot to login last night he pooped in his pull-ups before bed. Big smash potato big amount.\"",
     "logged": "2026-12-29T04:06:32Z",
     "by": "Miki"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "17:30",
+    "size": "big",
+    "texture": "melting",
+    "notes": "5:30 walked to the bathroom by himself. Big amount pooped, melting poop. (potty-training channel in Slack, posted by Ana at 5:36pm Dec 29; am/pm not stated, read as 5:30pm because it was posted 5:36pm)",
+    "logged": "2026-12-30T01:36:15Z",
+    "by": "Ana"
   }
 ];
 const DOSE_MARKERS = [
